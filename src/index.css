@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap');
+
+@layer base {
+  :root {
+    --background: 40 33% 96%;
+    --foreground: 0 0% 10%;
+    --card: 40 33% 96%;
+    --card-foreground: 0 0% 10%;
+    --popover: 40 33% 96%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 30 25% 44%;
+    --primary-foreground: 40 33% 96%;
+    --secondary: 37 20% 88%;
+    --secondary-foreground: 0 0% 10%;
+    --muted: 37 20% 88%;
+    --muted-foreground: 30 10% 45%;
+    --accent: 30 25% 44%;
+    --accent-foreground: 40 33% 96%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 37 20% 82%;
+    --input: 37 20% 82%;
+    --ring: 30 25% 44%;
+    --chart-1: 30 76% 50%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.25rem;
+    --sidebar-background: 40 33% 96%;
+    --sidebar-foreground: 0 0% 10%;
+    --sidebar-primary: 30 25% 44%;
+    --sidebar-primary-foreground: 40 33% 96%;
+    --sidebar-accent: 37 20% 88%;
+    --sidebar-accent-foreground: 0 0% 10%;
+    --sidebar-border: 37 20% 82%;
+    --sidebar-ring: 30 25% 44%;
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+  .dark {
+    --background: 0 0% 6%;
+    --foreground: 40 33% 96%;
+    --card: 0 0% 8%;
+    --card-foreground: 40 33% 96%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 40 33% 96%;
+    --primary: 30 25% 55%;
+    --primary-foreground: 0 0% 6%;
+    --secondary: 0 0% 14%;
+    --secondary-foreground: 40 33% 96%;
+    --muted: 0 0% 14%;
+    --muted-foreground: 30 10% 55%;
+    --accent: 30 25% 55%;
+    --accent-foreground: 0 0% 6%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 30 25% 55%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 40 33% 96%;
+    --sidebar-primary: 30 25% 55%;
+    --sidebar-primary-foreground: 0 0% 6%;
+    --sidebar-accent: 0 0% 14%;
+    --sidebar-accent-foreground: 40 33% 96%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 30 25% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
